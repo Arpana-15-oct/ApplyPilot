@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ApplyPilot</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header><span class="logo">&#9992;</span><strong>ApplyPilot</strong><button id="signout" class="link" hidden>Sign out</button></header>
+
+  <section id="login" hidden>
+    <p class="hint">Sign in with your ApplyPilot account.</p>
+    <label>Server address <input id="api" type="url" value="http://localhost:8000" /></label>
+    <label>Email <input id="email" type="email" autocomplete="username" /></label>
+    <label>Password <input id="password" type="password" autocomplete="current-password" /></label>
+    <button id="signin" class="primary">Sign in</button>
+  </section>
+
+  <section id="main" hidden>
+    <label>Which application is this page for?
+      <select id="apps"></select>
+    </label>
+    <button id="fill" class="primary">Fill this page</button>
+    <p class="hint">Fills only what is true and saved in your details. Salary, work authorization and open questions are never filled for you. You press Submit yourself.</p>
+    <div id="report" hidden></div>
+  </section>
+
+  <p id="message" role="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>

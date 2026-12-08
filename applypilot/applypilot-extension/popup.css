@@ -1,0 +1,21 @@
+:root { --brand:#3b4cca; --ink:#1c2128; --muted:#5d6572; --line:#dfe3ea; --ok:#176b3a; --warn:#8a5a00; --bad:#a1262b; }
+* { box-sizing: border-box; }
+body { width: 340px; margin: 0; padding: 14px; font: 14px/1.45 system-ui, sans-serif; color: var(--ink); }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+header .logo { display: inline-flex; width: 26px; height: 26px; align-items: center; justify-content: center; background: var(--brand); color: #fff; border-radius: 7px; }
+header .link { margin-left: auto; }
+label { display: block; font-weight: 600; margin-bottom: 10px; }
+input, select { display: block; width: 100%; margin-top: 4px; padding: 8px 10px; border: 1px solid #c3c9d4; border-radius: 8px; font: inherit; }
+button { font: inherit; cursor: pointer; }
+button.primary { width: 100%; min-height: 40px; border: 0; border-radius: 9px; background: var(--brand); color: #fff; font-weight: 600; }
+button.primary:disabled { opacity: .5; cursor: default; }
+button.link { background: none; border: 0; color: var(--brand); text-decoration: underline; padding: 0; }
+.hint { color: var(--muted); font-size: 12.5px; margin: 8px 0 0; }
+#message { margin: 10px 0 0; font-size: 13px; }
+#message.error { color: var(--bad); }
+#report { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 13px; }
+#report h3 { margin: 8px 0 4px; font-size: 13px; }
+#report ul { margin: 0; padding-left: 18px; }
+#report .ok { color: var(--ok); } #report .warn { color: var(--warn); }
+#report .draft { background: #fffbf2; border: 1px solid #ecd9a8; border-radius: 8px; padding: 8px; margin-top: 6px; }
+#report .draft button { margin-top: 6px; }
